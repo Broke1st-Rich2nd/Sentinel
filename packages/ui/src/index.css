@@ -1,0 +1,161 @@
+:root {
+  --bg: #0b1020;
+  --surface: #131a2e;
+  --surface-2: #1a2340;
+  --text: #e8ecf4;
+  --muted: #93a0bd;
+  --accent: #38e1c6;
+  --warn: #f5b544;
+  --danger: #ff6b6b;
+  --border: #26304d;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+.page { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+h1 { margin: 0; font-size: 2rem; letter-spacing: 0.02em; }
+.sub { color: var(--muted); margin: 4px 0 0; max-width: 560px; }
+.header-right { display: flex; gap: 10px; align-items: center; }
+
+.mode-badge {
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+}
+.mode-demo { color: var(--warn); border-color: var(--warn); }
+.mode-analyst { color: var(--accent); border-color: var(--accent); }
+
+.run-btn {
+  background: var(--accent);
+  color: #06231d;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.run-btn:disabled { opacity: 0.6; cursor: wait; }
+
+.meta { color: var(--muted); font-size: 0.9rem; }
+.demo-note {
+  background: var(--surface);
+  border: 1px solid var(--warn);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+.error { color: var(--danger); }
+
+h2 { font-size: 1.25rem; margin: 32px 0 12px; }
+h3 { font-size: 1rem; margin: 20px 0 8px; }
+
+table.watch {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border-radius: 8px;
+  overflow: hidden;
+}
+table.watch th, table.watch td {
+  text-align: left;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.95rem;
+}
+table.watch th { color: var(--muted); font-size: 0.85rem; }
+.pos { color: var(--accent); }
+.neg { color: var(--danger); }
+.sol-tag {
+  font-size: 0.7rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: var(--accent);
+}
+.pool-note { color: var(--muted); font-size: 0.9rem; }
+
+.portfolio-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+}
+.card-label { color: var(--muted); font-size: 0.85rem; }
+.card-value { font-size: 1.4rem; font-weight: 700; }
+.fineprint { color: var(--muted); font-size: 0.85rem; }
+.trades { padding-left: 18px; }
+.trades li { margin-bottom: 4px; }
+
+.memo {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+}
+.memo-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.memo-head h3 { margin: 0; }
+.verdict {
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.verdict-investigate { background: var(--warn); color: #241a02; }
+.verdict-watch { background: var(--surface-2); color: var(--accent); border: 1px solid var(--accent); }
+.verdict-ignore { background: var(--surface-2); color: var(--muted); border: 1px solid var(--border); }
+.memo-meta { color: var(--muted); font-size: 0.8rem; margin: 4px 0 10px; }
+.figures { padding-left: 18px; margin: 0 0 10px; }
+.figures li { margin-bottom: 3px; }
+.src { color: var(--muted); font-size: 0.85rem; }
+.why { margin: 6px 0; }
+.why-reasons { margin: 6px 0; font-size: 0.95rem; }
+.gaps { color: var(--warn); font-size: 0.9rem; margin: 6px 0 0; }
+
+.activity { list-style: none; padding: 0; }
+.activity li {
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.9rem;
+}
+.act-warning { color: var(--warn); font-weight: 600; }
+.act-paper_trade { color: var(--accent); font-weight: 600; }
+.mono { font-family: ui-monospace, monospace; font-size: 0.85rem; }
+.empty { color: var(--muted); }
+
+footer {
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+footer a { color: var(--accent); }

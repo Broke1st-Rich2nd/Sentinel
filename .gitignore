@@ -1,0 +1,18 @@
+# Secrets — never commit an API key. See .env.example.
+.env
+.env.local
+.env.*.local
+
+# Generated agent state (memos, portfolio, activity log) and UI snapshot copies.
+data/
+packages/ui/public/data/
+
+# Deps and build output.
+node_modules/
+packages/*/node_modules/
+packages/*/dist/
+packages/ui/dist/
+
+# Logs and OS junk.
+*.log
+.DS_Store
