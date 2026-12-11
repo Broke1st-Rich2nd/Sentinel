@@ -1,0 +1,703 @@
+{
+  "runCount": 16,
+  "lastRunAt": "2026-12-11T11:54:56.323Z",
+  "lastRunId": "run-20261211115452-1",
+  "portfolio": {
+    "cashUsd": 1000,
+    "startingCashUsd": 1000,
+    "positions": [],
+    "trades": [],
+    "updatedAt": "2026-12-11T11:54:56.323Z"
+  },
+  "memos": [
+    {
+      "id": "memo-20261209031332-deg-sol-1",
+      "createdAt": "2026-12-09T03:13:32.633Z",
+      "kind": "new_pool",
+      "subject": "Deg / SOL",
+      "title": "New Solana pool: Deg / SOL",
+      "figures": [
+        {
+          "label": "Pool reserve",
+          "value": "$2.9K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m volume",
+          "value": "$1.3K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m buys / sells",
+          "value": "17 / 9",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-09T03:11:35Z",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Fully diluted valuation",
+          "value": "$1.9K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Dexscreener cross-check: 24h volume",
+          "value": "$7.7K",
+          "source": "GET api.dexscreener.com/latest/dex (Dexscreener)"
+        },
+        {
+          "label": "Dexscreener cross-check: liquidity",
+          "value": "n/a",
+          "source": "GET api.dexscreener.com/latest/dex (Dexscreener)"
+        }
+      ],
+      "why": [
+        "New Solana pool Deg / SOL (DEX: pump-fun) cleared all three new-pool thresholds: reserve $2.9K (min $1.0K), 5m volume $1.3K (min $500.00), 17 buys in 5m (min 10).",
+        "Dexscreener independently shows this token trading (24h volume $7.7K, liquidity n/a) — the CoinGecko new-pool signal is corroborated on-chain."
+      ],
+      "verdict": "WATCH",
+      "verdictReasons": [
+        "Pool cleared the minimum thresholds, but early flow is modest — worth watching in case it builds.",
+        "No paper trade: new-pool INVESTIGATE needs strong early buys, and this pool does not have them yet."
+      ],
+      "dataGaps": [],
+      "sources": [
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+        "GET api.dexscreener.com/latest/dex (Dexscreener)"
+      ]
+    }
+  ],
+  "activity": [
+    {
+      "at": "2026-12-09T03:06:40.519Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209030640-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:06:41.657Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:06:43.934Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-09T03:06:44.418Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:06:44.419Z",
+      "type": "run_finished",
+      "message": "Run run-20261209030640-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:07:06.052Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209030706-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:07:06.642Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:07:09.358Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:07:10.052Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:07:10.052Z",
+      "type": "run_finished",
+      "message": "Run run-20261209030706-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:07:22.235Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209030722-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:07:22.754Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:07:25.451Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:07:26.222Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:07:26.222Z",
+      "type": "run_finished",
+      "message": "Run run-20261209030722-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:08:11.984Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209030811-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:08:12.900Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:08:15.274Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:08:16.612Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:08:16.613Z",
+      "type": "run_finished",
+      "message": "Run run-20261209030811-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:09:02.202Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209030902-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:09:03.390Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:09:05.653Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-09T03:09:06.212Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:09:06.213Z",
+      "type": "run_finished",
+      "message": "Run run-20261209030902-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:10:07.116Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031007-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:10:10.508Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:10:12.862Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-09T03:10:13.508Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:10:13.508Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031007-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:11:16.012Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031116-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:11:16.823Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:11:19.423Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:11:20.884Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:11:20.896Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031116-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:12:23.460Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031223-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:12:24.413Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:12:26.796Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-09T03:12:27.503Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:12:27.503Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031223-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:13:28.251Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031328-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:13:28.999Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:13:31.533Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:13:32.633Z",
+      "type": "event_detected",
+      "message": "new_pool — Deg / SOL: New Solana pool Deg / SOL: $2.9K reserve, $1.3K in 5m, 17 buys (verdict WATCH)."
+    },
+    {
+      "at": "2026-12-09T03:13:32.633Z",
+      "type": "memo_written",
+      "message": "Memo memo-20261209031332-deg-sol-1 written: New Solana pool: Deg / SOL (verdict WATCH)."
+    },
+    {
+      "at": "2026-12-09T03:13:32.633Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031328-1 finished: 1 event(s), 1 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:13:56.036Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031356-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:13:56.594Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:13:59.243Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:14:00.077Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:14:00.077Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031356-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:14:36.605Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031436-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:14:37.908Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:14:40.306Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:14:41.804Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:14:41.808Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031436-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:16:45.838Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209031645-1 started (mode: demo)."
+    },
+    {
+      "at": "2026-12-09T03:16:47.103Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:16:49.402Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:16:50.502Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:16:50.503Z",
+      "type": "run_finished",
+      "message": "Run run-20261209031645-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-09T03:20:42.094Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261209032042-1 started (mode: analyst)."
+    },
+    {
+      "at": "2026-12-09T03:20:43.292Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T03:20:45.502Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-09T03:20:47.202Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-09T03:20:47.205Z",
+      "type": "run_finished",
+      "message": "Run run-20261209032042-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-11T10:43:05.668Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261211104305-1 started (mode: analyst)."
+    },
+    {
+      "at": "2026-12-11T10:43:06.692Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T10:43:08.904Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-11T10:43:09.947Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-11T10:43:09.947Z",
+      "type": "run_finished",
+      "message": "Run run-20261211104305-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-11T11:46:33.516Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261211114633-1 started (mode: analyst)."
+    },
+    {
+      "at": "2026-12-11T11:46:34.429Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T11:46:36.781Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-11T11:46:37.347Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-11T11:46:37.347Z",
+      "type": "run_finished",
+      "message": "Run run-20261211114633-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-11T11:54:52.597Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261211115452-1 started (mode: analyst)."
+    },
+    {
+      "at": "2026-12-11T11:54:53.389Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T11:54:55.789Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-11T11:54:56.322Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-11T11:54:56.323Z",
+      "type": "run_finished",
+      "message": "Run run-20261211115452-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    }
+  ]
+}

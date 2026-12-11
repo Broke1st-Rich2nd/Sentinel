@@ -1,0 +1,367 @@
+{
+  "runId": "run-20261211115452-1",
+  "startedAt": "2026-12-11T11:54:52.597Z",
+  "finishedAt": "2026-12-11T11:54:56.323Z",
+  "mode": "analyst",
+  "watch": {
+    "fetchedAt": "2026-12-11T11:54:56.322Z",
+    "mode": "analyst",
+    "markets": [
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "priceUsd": 46853,
+        "change1hPct": 0.0706,
+        "change24hPct": -2.75863,
+        "high24hUsd": 48590,
+        "low24hUsd": 46215,
+        "marketCapUsd": 942832285913,
+        "volume24hUsd": 30304121388,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": false
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "priceUsd": 1457.92,
+        "change1hPct": 0.5199,
+        "change24hPct": -0.99927,
+        "high24hUsd": 1482.79,
+        "low24hUsd": 1429.81,
+        "marketCapUsd": 178294435475,
+        "volume24hUsd": 9016817172,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": false
+      },
+      {
+        "id": "solana",
+        "symbol": "SOL",
+        "name": "Solana",
+        "priceUsd": 57.37,
+        "change1hPct": 0.1424,
+        "change24hPct": -4.38478,
+        "high24hUsd": 60.53,
+        "low24hUsd": 56.62,
+        "marketCapUsd": 34087530667,
+        "volume24hUsd": 2469460825,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "jupiter-exchange-solana",
+        "symbol": "JUP",
+        "name": "Jupiter",
+        "priceUsd": 0.191169,
+        "change1hPct": 0.2906,
+        "change24hPct": -4.59004,
+        "high24hUsd": 0.203972,
+        "low24hUsd": 0.188147,
+        "marketCapUsd": 634560875,
+        "volume24hUsd": 36875109,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "pyth-network",
+        "symbol": "PYTH",
+        "name": "Pyth Network",
+        "priceUsd": 0.04078224,
+        "change1hPct": 0.6526,
+        "change24hPct": -4.50744,
+        "high24hUsd": 0.04385814,
+        "low24hUsd": 0.04025623,
+        "marketCapUsd": 321158450,
+        "volume24hUsd": 12544124,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "raydium",
+        "symbol": "RAY",
+        "name": "Raydium",
+        "priceUsd": 1.15,
+        "change1hPct": 0.259,
+        "change24hPct": -2.84328,
+        "high24hUsd": 1.19,
+        "low24hUsd": 1.14,
+        "marketCapUsd": 310788798,
+        "volume24hUsd": 12261884,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "bonk",
+        "symbol": "BONK",
+        "name": "Bonk",
+        "priceUsd": 0.00000186,
+        "change1hPct": 1.1157,
+        "change24hPct": -0.93613,
+        "high24hUsd": 0.0000019,
+        "low24hUsd": 0.00000183,
+        "marketCapUsd": 163542807,
+        "volume24hUsd": 13937956,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "dogwifcoin",
+        "symbol": "WIF",
+        "name": "dogwifhat",
+        "priceUsd": 0.114882,
+        "change1hPct": 0.6475,
+        "change24hPct": -2.98683,
+        "high24hUsd": 0.121212,
+        "low24hUsd": 0.113295,
+        "marketCapUsd": 114758202,
+        "volume24hUsd": 27234182,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "jito-governance-token",
+        "symbol": "JTO",
+        "name": "Jito",
+        "priceUsd": 0.150418,
+        "change1hPct": 0.8891,
+        "change24hPct": -5.51046,
+        "high24hUsd": 0.177176,
+        "low24hUsd": 0.146452,
+        "marketCapUsd": 83076269,
+        "volume24hUsd": 25402882,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      },
+      {
+        "id": "orca",
+        "symbol": "ORCA",
+        "name": "Orca",
+        "priceUsd": 1.009,
+        "change1hPct": 0.3498,
+        "change24hPct": -0.77616,
+        "high24hUsd": 1.029,
+        "low24hUsd": 0.98963,
+        "marketCapUsd": 61361554,
+        "volume24hUsd": 6511442,
+        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "solanaNative": true
+      }
+    ],
+    "trending": [
+      {
+        "id": "predict-fun",
+        "symbol": "PREDICT",
+        "name": "Predict.fun",
+        "marketCapRank": 185,
+        "priceBtc": 0.00001807075229207633
+      },
+      {
+        "id": "apro",
+        "symbol": "AT",
+        "name": "Apro",
+        "marketCapRank": 394,
+        "priceBtc": 0.00000308303191340665
+      },
+      {
+        "id": "tezos",
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "marketCapRank": 139,
+        "priceBtc": 0.000004075923815203124
+      },
+      {
+        "id": "bitway",
+        "symbol": "BTW",
+        "name": "Bitway",
+        "marketCapRank": 26,
+        "priceBtc": 0.00008629190107071603
+      },
+      {
+        "id": "evaa-protocol",
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "marketCapRank": 944,
+        "priceBtc": 0.00001412145042014354
+      },
+      {
+        "id": "bitcoin",
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "marketCapRank": 1,
+        "priceBtc": 0.9984857406905528
+      },
+      {
+        "id": "pharos-network",
+        "symbol": "PROS",
+        "name": "Pharos",
+        "marketCapRank": 176,
+        "priceBtc": 0.00002259438431612747
+      },
+      {
+        "id": "pudgy-penguins",
+        "symbol": "PENGU",
+        "name": "Pudgy Penguins",
+        "marketCapRank": 142,
+        "priceBtc": 6.933956379690993e-8
+      },
+      {
+        "id": "monad",
+        "symbol": "MON",
+        "name": "Monad",
+        "marketCapRank": 155,
+        "priceBtc": 1.391187543100485e-7
+      },
+      {
+        "id": "pearl-2",
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "marketCapRank": 85,
+        "priceBtc": 0.00003140890283203456
+      },
+      {
+        "id": "peaq-2",
+        "symbol": "PEAQ",
+        "name": "peaq",
+        "marketCapRank": 381,
+        "priceBtc": 3.935044360860917e-7
+      },
+      {
+        "id": "nervos-network",
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "marketCapRank": 304,
+        "priceBtc": 2.75942830212455e-8
+      },
+      {
+        "id": "ethereum",
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "marketCapRank": 2,
+        "priceBtc": 0.03108169743532625
+      },
+      {
+        "id": "starknet",
+        "symbol": "STRK",
+        "name": "Starknet",
+        "marketCapRank": 111,
+        "priceBtc": 8.580510951902107e-7
+      },
+      {
+        "id": "algorand",
+        "symbol": "ALGO",
+        "name": "Algorand",
+        "marketCapRank": 68,
+        "priceBtc": 0.000002086553105003559
+      }
+    ],
+    "categories": [
+      {
+        "id": "layer-1",
+        "name": "Layer 1 (L1)",
+        "marketCapUsd": 1371371105271.0923,
+        "marketCapChange24hPct": -2.599506858314302,
+        "volume24hUsd": 47888591156.02554,
+        "updatedAt": "2026-12-11T11:49:40.000Z"
+      },
+      {
+        "id": "decentralized-finance-defi",
+        "name": "Decentralized Finance (DeFi)",
+        "marketCapUsd": 48748695768.52677,
+        "marketCapChange24hPct": -1.1303504443139287,
+        "volume24hUsd": 3277715544.8468637,
+        "updatedAt": "2026-12-11T11:49:40.000Z"
+      },
+      {
+        "id": "meme-token",
+        "name": "Meme",
+        "marketCapUsd": 17154039189.849644,
+        "marketCapChange24hPct": -1.5214838652180624,
+        "volume24hUsd": 1127060891.428659,
+        "updatedAt": "2026-12-11T11:49:40.000Z"
+      },
+      {
+        "id": "artificial-intelligence",
+        "name": "Artificial Intelligence (AI)",
+        "marketCapUsd": 14951873019.78067,
+        "marketCapChange24hPct": -3.0186960711204973,
+        "volume24hUsd": 1195932338.7804928,
+        "updatedAt": "2026-12-11T11:49:40.000Z"
+      },
+      {
+        "id": "solana-ecosystem",
+        "name": "Solana Ecosystem",
+        "marketCapUsd": 0,
+        "marketCapChange24hPct": 0,
+        "volume24hUsd": 0,
+        "updatedAt": ""
+      }
+    ],
+    "newPools": [],
+    "solUsdcPool": {
+      "pairAddress": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "dexId": "raydium",
+      "priceUsd": 57.17,
+      "liquidityUsd": 9333793.73,
+      "volume24hUsd": 1934807.37,
+      "change24hPct": -4.34,
+      "txns24hBuys": 20550,
+      "txns24hSells": 14335,
+      "url": "https://dexscreener.com/solana/58oqchx4ywmvkdwllzzbi4chocc2fqcuwbkwmihlyqo2"
+    },
+    "failedEndpoints": [
+      "/onchain/networks/solana/new_pools"
+    ]
+  },
+  "events": [],
+  "memos": [],
+  "trades": [],
+  "portfolio": {
+    "cashUsd": 1000,
+    "startingCashUsd": 1000,
+    "positions": [],
+    "trades": [],
+    "updatedAt": "2026-12-11T11:54:56.323Z"
+  },
+  "activity": [
+    {
+      "at": "2026-12-11T11:54:52.597Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261211115452-1 started (mode: analyst)."
+    },
+    {
+      "at": "2026-12-11T11:54:53.389Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T11:54:55.789Z",
+      "type": "warning",
+      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+    },
+    {
+      "at": "2026-12-11T11:54:56.322Z",
+      "type": "event_detected",
+      "message": "No event cleared a threshold this run. Nothing to memo."
+    },
+    {
+      "at": "2026-12-11T11:54:56.323Z",
+      "type": "run_finished",
+      "message": "Run run-20261211115452-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    }
+  ]
+}

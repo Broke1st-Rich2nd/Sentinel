@@ -3,9 +3,8 @@
 .env.local
 .env.*.local
 
-# Generated agent state (memos, portfolio, activity log) and UI snapshot copies.
-data/
-packages/ui/public/data/
+# Generated agent state stays local; the UI snapshot copy is committed so the public demo opens with real memos.
+/data/
 
 # Deps and build output.
 node_modules/

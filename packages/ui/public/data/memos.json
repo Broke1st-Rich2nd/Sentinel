@@ -1,0 +1,60 @@
+[
+  {
+    "id": "memo-20261209031332-deg-sol-1",
+    "createdAt": "2026-12-09T03:13:32.633Z",
+    "kind": "new_pool",
+    "subject": "Deg / SOL",
+    "title": "New Solana pool: Deg / SOL",
+    "figures": [
+      {
+        "label": "Pool reserve",
+        "value": "$2.9K",
+        "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      },
+      {
+        "label": "5m volume",
+        "value": "$1.3K",
+        "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      },
+      {
+        "label": "5m buys / sells",
+        "value": "17 / 9",
+        "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      },
+      {
+        "label": "Pool created",
+        "value": "2026-12-09T03:11:35Z",
+        "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      },
+      {
+        "label": "Fully diluted valuation",
+        "value": "$1.9K",
+        "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      },
+      {
+        "label": "Dexscreener cross-check: 24h volume",
+        "value": "$7.7K",
+        "source": "GET api.dexscreener.com/latest/dex (Dexscreener)"
+      },
+      {
+        "label": "Dexscreener cross-check: liquidity",
+        "value": "n/a",
+        "source": "GET api.dexscreener.com/latest/dex (Dexscreener)"
+      }
+    ],
+    "why": [
+      "New Solana pool Deg / SOL (DEX: pump-fun) cleared all three new-pool thresholds: reserve $2.9K (min $1.0K), 5m volume $1.3K (min $500.00), 17 buys in 5m (min 10).",
+      "Dexscreener independently shows this token trading (24h volume $7.7K, liquidity n/a) — the CoinGecko new-pool signal is corroborated on-chain."
+    ],
+    "verdict": "WATCH",
+    "verdictReasons": [
+      "Pool cleared the minimum thresholds, but early flow is modest — worth watching in case it builds.",
+      "No paper trade: new-pool INVESTIGATE needs strong early buys, and this pool does not have them yet."
+    ],
+    "dataGaps": [],
+    "sources": [
+      "GET /onchain/networks/solana/new_pools (api.coingecko.com)",
+      "GET api.dexscreener.com/latest/dex (Dexscreener)"
+    ]
+  }
+]
