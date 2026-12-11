@@ -1,15 +1,63 @@
 {
-  "runCount": 16,
-  "lastRunAt": "2026-12-11T11:54:56.323Z",
-  "lastRunId": "run-20261211115452-1",
+  "runCount": 17,
+  "lastRunAt": "2026-12-11T11:57:08.924Z",
+  "lastRunId": "run-20261211115704-1",
   "portfolio": {
     "cashUsd": 1000,
     "startingCashUsd": 1000,
     "positions": [],
     "trades": [],
-    "updatedAt": "2026-12-11T11:54:56.323Z"
+    "updatedAt": "2026-12-11T11:57:08.924Z"
   },
   "memos": [
+    {
+      "id": "memo-20261211115708-pve-sol-1",
+      "createdAt": "2026-12-11T11:57:08.923Z",
+      "kind": "new_pool",
+      "subject": "PVE / SOL",
+      "title": "New Solana pool: PVE / SOL",
+      "figures": [
+        {
+          "label": "Pool reserve",
+          "value": "$1.6K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m volume",
+          "value": "$838.44",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m buys / sells",
+          "value": "16 / 10",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-11T11:56:42Z",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Fully diluted valuation",
+          "value": "$2.0K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        }
+      ],
+      "why": [
+        "New Solana pool PVE / SOL (DEX: pump-fun) cleared all three new-pool thresholds: reserve $1.6K (min $1.0K), 5m volume $838.44 (min $500.00), 16 buys in 5m (min 10)."
+      ],
+      "verdict": "WATCH",
+      "verdictReasons": [
+        "Pool cleared the minimum thresholds, but early flow is modest — worth watching in case it builds.",
+        "No paper trade: new-pool INVESTIGATE needs strong early buys, and this pool does not have them yet."
+      ],
+      "dataGaps": [
+        "Dexscreener cross-check unavailable for this token (no pair indexed yet) — the new-pool signal is CoinGecko-only."
+      ],
+      "sources": [
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      ]
+    },
     {
       "id": "memo-20261209031332-deg-sol-1",
       "createdAt": "2026-12-09T03:13:32.633Z",
@@ -698,6 +746,50 @@
       "at": "2026-12-11T11:54:56.323Z",
       "type": "run_finished",
       "message": "Run run-20261211115452-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+    },
+    {
+      "at": "2026-12-11T11:57:04.324Z",
+      "type": "run_started",
+      "message": "Sentinel run run-20261211115704-1 started (mode: analyst)."
+    },
+    {
+      "at": "2026-12-11T11:57:05.166Z",
+      "type": "watch_fetched",
+      "message": "Fetched /coins/markets: 10 coins.",
+      "detail": {
+        "coins": [
+          "BTC",
+          "ETH",
+          "SOL",
+          "JUP",
+          "PYTH",
+          "RAY",
+          "BONK",
+          "WIF",
+          "JTO",
+          "ORCA"
+        ]
+      }
+    },
+    {
+      "at": "2026-12-11T11:57:07.765Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
+    },
+    {
+      "at": "2026-12-11T11:57:08.923Z",
+      "type": "event_detected",
+      "message": "new_pool — PVE / SOL: New Solana pool PVE / SOL: $1.6K reserve, $838.44 in 5m, 16 buys (verdict WATCH)."
+    },
+    {
+      "at": "2026-12-11T11:57:08.923Z",
+      "type": "memo_written",
+      "message": "Memo memo-20261211115708-pve-sol-1 written: New Solana pool: PVE / SOL (verdict WATCH)."
+    },
+    {
+      "at": "2026-12-11T11:57:08.924Z",
+      "type": "run_finished",
+      "message": "Run run-20261211115704-1 finished: 1 event(s), 1 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
     }
   ]
 }

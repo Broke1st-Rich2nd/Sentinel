@@ -13,6 +13,7 @@ export interface WatchEntry {
 }
 
 export const CG_BASE = "https://api.coingecko.com/api/v3";
+export const CG_PRO_BASE = "https://pro-api.coingecko.com/api/v3";
 export const DEX_BASE = "https://api.dexscreener.com/latest/dex";
 
 /**

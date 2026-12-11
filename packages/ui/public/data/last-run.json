@@ -1,80 +1,80 @@
 {
-  "runId": "run-20261211115452-1",
-  "startedAt": "2026-12-11T11:54:52.597Z",
-  "finishedAt": "2026-12-11T11:54:56.323Z",
+  "runId": "run-20261211115704-1",
+  "startedAt": "2026-12-11T11:57:04.324Z",
+  "finishedAt": "2026-12-11T11:57:08.924Z",
   "mode": "analyst",
   "watch": {
-    "fetchedAt": "2026-12-11T11:54:56.322Z",
+    "fetchedAt": "2026-12-11T11:57:08.538Z",
     "mode": "analyst",
     "markets": [
       {
         "id": "bitcoin",
         "symbol": "BTC",
         "name": "Bitcoin",
-        "priceUsd": 46853,
+        "priceUsd": 46835,
         "change1hPct": 0.0706,
-        "change24hPct": -2.75863,
+        "change24hPct": -2.86213,
         "high24hUsd": 48590,
         "low24hUsd": 46215,
-        "marketCapUsd": 942832285913,
-        "volume24hUsd": 30304121388,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 942378488221,
+        "volume24hUsd": 30313802790,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": false
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
         "name": "Ethereum",
-        "priceUsd": 1457.92,
+        "priceUsd": 1457.76,
         "change1hPct": 0.5199,
-        "change24hPct": -0.99927,
+        "change24hPct": -1.03425,
         "high24hUsd": 1482.79,
         "low24hUsd": 1429.81,
-        "marketCapUsd": 178294435475,
-        "volume24hUsd": 9016817172,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 178259833075,
+        "volume24hUsd": 9020373071,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": false
       },
       {
         "id": "solana",
         "symbol": "SOL",
         "name": "Solana",
-        "priceUsd": 57.37,
+        "priceUsd": 57.33,
         "change1hPct": 0.1424,
-        "change24hPct": -4.38478,
+        "change24hPct": -4.40716,
         "high24hUsd": 60.53,
         "low24hUsd": 56.62,
-        "marketCapUsd": 34087530667,
-        "volume24hUsd": 2469460825,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 34064318977,
+        "volume24hUsd": 2471875692,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
         "id": "jupiter-exchange-solana",
         "symbol": "JUP",
         "name": "Jupiter",
-        "priceUsd": 0.191169,
+        "priceUsd": 0.191232,
         "change1hPct": 0.2906,
-        "change24hPct": -4.59004,
+        "change24hPct": -4.78806,
         "high24hUsd": 0.203972,
         "low24hUsd": 0.188147,
-        "marketCapUsd": 634560875,
-        "volume24hUsd": 36875109,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 634549444,
+        "volume24hUsd": 36894872,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
         "id": "pyth-network",
         "symbol": "PYTH",
         "name": "Pyth Network",
-        "priceUsd": 0.04078224,
+        "priceUsd": 0.04071892,
         "change1hPct": 0.6526,
-        "change24hPct": -4.50744,
+        "change24hPct": -4.31662,
         "high24hUsd": 0.04385814,
         "low24hUsd": 0.04025623,
-        "marketCapUsd": 321158450,
-        "volume24hUsd": 12544124,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 320772533,
+        "volume24hUsd": 12526974,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
@@ -83,12 +83,12 @@
         "name": "Raydium",
         "priceUsd": 1.15,
         "change1hPct": 0.259,
-        "change24hPct": -2.84328,
+        "change24hPct": -2.84456,
         "high24hUsd": 1.19,
         "low24hUsd": 1.14,
-        "marketCapUsd": 310788798,
-        "volume24hUsd": 12261884,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 310577128,
+        "volume24hUsd": 12227506,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
@@ -97,54 +97,54 @@
         "name": "Bonk",
         "priceUsd": 0.00000186,
         "change1hPct": 1.1157,
-        "change24hPct": -0.93613,
+        "change24hPct": -1.05754,
         "high24hUsd": 0.0000019,
         "low24hUsd": 0.00000183,
-        "marketCapUsd": 163542807,
-        "volume24hUsd": 13937956,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 164040864,
+        "volume24hUsd": 13933080,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
         "id": "dogwifcoin",
         "symbol": "WIF",
         "name": "dogwifhat",
-        "priceUsd": 0.114882,
+        "priceUsd": 0.114843,
         "change1hPct": 0.6475,
-        "change24hPct": -2.98683,
+        "change24hPct": -3.02791,
         "high24hUsd": 0.121212,
         "low24hUsd": 0.113295,
-        "marketCapUsd": 114758202,
-        "volume24hUsd": 27234182,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 114749742,
+        "volume24hUsd": 27200340,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
         "id": "jito-governance-token",
         "symbol": "JTO",
         "name": "Jito",
-        "priceUsd": 0.150418,
+        "priceUsd": 0.150376,
         "change1hPct": 0.8891,
-        "change24hPct": -5.51046,
+        "change24hPct": -5.55433,
         "high24hUsd": 0.177176,
         "low24hUsd": 0.146452,
-        "marketCapUsd": 83076269,
-        "volume24hUsd": 25402882,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 83055716,
+        "volume24hUsd": 25462594,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       },
       {
         "id": "orca",
         "symbol": "ORCA",
         "name": "Orca",
-        "priceUsd": 1.009,
+        "priceUsd": 1.01,
         "change1hPct": 0.3498,
-        "change24hPct": -0.77616,
+        "change24hPct": -0.71861,
         "high24hUsd": 1.029,
         "low24hUsd": 0.98963,
-        "marketCapUsd": 61361554,
-        "volume24hUsd": 6511442,
-        "lastUpdated": "2026-12-11T11:53:53.000Z",
+        "marketCapUsd": 61426252,
+        "volume24hUsd": 6517943,
+        "lastUpdated": "2026-12-11T11:56:55.000Z",
         "solanaNative": true
       }
     ],
@@ -153,140 +153,140 @@
         "id": "predict-fun",
         "symbol": "PREDICT",
         "name": "Predict.fun",
-        "marketCapRank": 185,
-        "priceBtc": 0.00001807075229207633
+        "marketCapRank": 177,
+        "priceBtc": 0.00001907110047827589
       },
       {
         "id": "apro",
         "symbol": "AT",
         "name": "Apro",
-        "marketCapRank": 394,
-        "priceBtc": 0.00000308303191340665
+        "marketCapRank": 392,
+        "priceBtc": 0.000003127529679860613
       },
       {
-        "id": "tezos",
-        "symbol": "XTZ",
-        "name": "Tezos",
-        "marketCapRank": 139,
-        "priceBtc": 0.000004075923815203124
+        "id": "evaa-protocol",
+        "symbol": "EVAA",
+        "name": "EVAA Protocol",
+        "marketCapRank": 945,
+        "priceBtc": 0.00001418721369407597
       },
       {
         "id": "bitway",
         "symbol": "BTW",
         "name": "Bitway",
         "marketCapRank": 26,
-        "priceBtc": 0.00008629190107071603
+        "priceBtc": 0.00008732394625383324
       },
       {
-        "id": "evaa-protocol",
-        "symbol": "EVAA",
-        "name": "EVAA Protocol",
-        "marketCapRank": 944,
-        "priceBtc": 0.00001412145042014354
+        "id": "tezos",
+        "symbol": "XTZ",
+        "name": "Tezos",
+        "marketCapRank": 139,
+        "priceBtc": 0.000004079219125864747
       },
       {
         "id": "bitcoin",
         "symbol": "BTC",
         "name": "Bitcoin",
         "marketCapRank": 1,
-        "priceBtc": 0.9984857406905528
+        "priceBtc": 0.9991817906479997
       },
       {
         "id": "pharos-network",
         "symbol": "PROS",
         "name": "Pharos",
-        "marketCapRank": 176,
-        "priceBtc": 0.00002259438431612747
+        "marketCapRank": 202,
+        "priceBtc": 0.00001851930515368878
       },
       {
         "id": "pudgy-penguins",
         "symbol": "PENGU",
         "name": "Pudgy Penguins",
-        "marketCapRank": 142,
-        "priceBtc": 6.933956379690993e-8
-      },
-      {
-        "id": "monad",
-        "symbol": "MON",
-        "name": "Monad",
-        "marketCapRank": 155,
-        "priceBtc": 1.391187543100485e-7
-      },
-      {
-        "id": "pearl-2",
-        "symbol": "PEARL",
-        "name": "Pearl",
-        "marketCapRank": 85,
-        "priceBtc": 0.00003140890283203456
-      },
-      {
-        "id": "peaq-2",
-        "symbol": "PEAQ",
-        "name": "peaq",
-        "marketCapRank": 381,
-        "priceBtc": 3.935044360860917e-7
-      },
-      {
-        "id": "nervos-network",
-        "symbol": "CKB",
-        "name": "Nervos Network",
-        "marketCapRank": 304,
-        "priceBtc": 2.75942830212455e-8
+        "marketCapRank": 141,
+        "priceBtc": 6.942046424787523e-8
       },
       {
         "id": "ethereum",
         "symbol": "ETH",
         "name": "Ethereum",
         "marketCapRank": 2,
-        "priceBtc": 0.03108169743532625
+        "priceBtc": 0.03109618829298533
       },
       {
-        "id": "starknet",
-        "symbol": "STRK",
-        "name": "Starknet",
-        "marketCapRank": 111,
-        "priceBtc": 8.580510951902107e-7
+        "id": "nervos-network",
+        "symbol": "CKB",
+        "name": "Nervos Network",
+        "marketCapRank": 307,
+        "priceBtc": 2.753763039107778e-8
+      },
+      {
+        "id": "pearl-2",
+        "symbol": "PEARL",
+        "name": "Pearl",
+        "marketCapRank": 85,
+        "priceBtc": 0.00003147136425309969
       },
       {
         "id": "algorand",
         "symbol": "ALGO",
         "name": "Algorand",
         "marketCapRank": 68,
-        "priceBtc": 0.000002086553105003559
+        "priceBtc": 0.000002089924176904085
+      },
+      {
+        "id": "quantus",
+        "symbol": "QTC",
+        "name": "Quantus",
+        "marketCapRank": 915,
+        "priceBtc": 0.0006840317332486948
+      },
+      {
+        "id": "monad",
+        "symbol": "MON",
+        "name": "Monad",
+        "marketCapRank": 155,
+        "priceBtc": 1.415508572912389e-7
+      },
+      {
+        "id": "quantum-resistant-ledger",
+        "symbol": "QRL",
+        "name": "Quantum Resistant Ledger",
+        "marketCapRank": 188,
+        "priceBtc": 0.00003554287652287978
       }
     ],
     "categories": [
       {
         "id": "layer-1",
         "name": "Layer 1 (L1)",
-        "marketCapUsd": 1371371105271.0923,
-        "marketCapChange24hPct": -2.599506858314302,
-        "volume24hUsd": 47888591156.02554,
-        "updatedAt": "2026-12-11T11:49:40.000Z"
+        "marketCapUsd": 1370741013139.8848,
+        "marketCapChange24hPct": -2.644258628326385,
+        "volume24hUsd": 47883999267.11408,
+        "updatedAt": "2026-12-11T11:53:40.000Z"
       },
       {
         "id": "decentralized-finance-defi",
         "name": "Decentralized Finance (DeFi)",
-        "marketCapUsd": 48748695768.52677,
-        "marketCapChange24hPct": -1.1303504443139287,
-        "volume24hUsd": 3277715544.8468637,
-        "updatedAt": "2026-12-11T11:49:40.000Z"
+        "marketCapUsd": 48762907391.44972,
+        "marketCapChange24hPct": -1.1015271464624024,
+        "volume24hUsd": 3283818532.198532,
+        "updatedAt": "2026-12-11T11:53:40.000Z"
       },
       {
         "id": "meme-token",
         "name": "Meme",
-        "marketCapUsd": 17154039189.849644,
-        "marketCapChange24hPct": -1.5214838652180624,
-        "volume24hUsd": 1127060891.428659,
-        "updatedAt": "2026-12-11T11:49:40.000Z"
+        "marketCapUsd": 17148897006.374949,
+        "marketCapChange24hPct": -1.551004294352935,
+        "volume24hUsd": 1125776977.2005262,
+        "updatedAt": "2026-12-11T11:53:40.000Z"
       },
       {
         "id": "artificial-intelligence",
         "name": "Artificial Intelligence (AI)",
-        "marketCapUsd": 14951873019.78067,
-        "marketCapChange24hPct": -3.0186960711204973,
-        "volume24hUsd": 1195932338.7804928,
-        "updatedAt": "2026-12-11T11:49:40.000Z"
+        "marketCapUsd": 14956908394.069504,
+        "marketCapChange24hPct": -2.986035469759384,
+        "volume24hUsd": 1182493675.6226625,
+        "updatedAt": "2026-12-11T11:53:40.000Z"
       },
       {
         "id": "solana-ecosystem",
@@ -297,40 +297,512 @@
         "updatedAt": ""
       }
     ],
-    "newPools": [],
+    "newPools": [
+      {
+        "address": "S7hQQxGJC1VoZV3h8XvGiaarfdPPn7RpzqSnuamNP5v",
+        "name": "zous / SOL",
+        "baseTokenMint": "6D92NQGXDgUuHnGAmMwCHek4iMzLDp4v2doRPnSwpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:47Z",
+        "fdvUsd": 2651.118912,
+        "reserveUsd": 1353.33261908004,
+        "priceUsd": 0.000002085992654326908,
+        "change5mPct": -18.759,
+        "change1hPct": -18.759,
+        "volume5mUsd": 9.2061327229,
+        "volume1hUsd": 9.2061327229,
+        "txns5mBuys": 1,
+        "txns5mSells": 2,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "64kxavPQDbv1b7ivyqDG1LL33kt45RCZupto5FatJsNm",
+        "name": "Op cat / SOL",
+        "baseTokenMint": "EgMJjE7HoWu3NxgN4VoKar4wqSYADHbr7xv148s6pump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:46Z",
+        "fdvUsd": 2770.792248,
+        "reserveUsd": 1234.19104086919,
+        "priceUsd": 0.0000021726475517875013,
+        "change5mPct": -14.234,
+        "change1hPct": -14.234,
+        "volume5mUsd": 2.4580568151,
+        "volume1hUsd": 2.4580568151,
+        "txns5mBuys": 0,
+        "txns5mSells": 2,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "A5GhouuRvFbZXN89myCY8nddKq8SBmHXnVDdy9z9Pt6q",
+        "name": "BPCATE / SOL",
+        "baseTokenMint": "89MPaYFTWQ3b4B6XfVfGJiYiudrUXfdH7ibHWyCupump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:45Z",
+        "fdvUsd": 2944.584638,
+        "reserveUsd": 848.914171008961,
+        "priceUsd": 8.376529684540559e-7,
+        "change5mPct": -9.631,
+        "change1hPct": -9.631,
+        "volume5mUsd": 33.290501582,
+        "volume1hUsd": 33.290501582,
+        "txns5mBuys": 1,
+        "txns5mSells": 2,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "4jmLKoPDxL7qyFvLzrEwJwcP38vqouQrW8dudACSZzfq",
+        "name": "PVE / SOL",
+        "baseTokenMint": "GghYi5d5KwYk88ikdsRqMZ6cx1L7tMUSW3vVuoECpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:42Z",
+        "fdvUsd": 1992.010337,
+        "reserveUsd": 1629.3367,
+        "priceUsd": 0.0000018802265262032643,
+        "change5mPct": 1.292,
+        "change1hPct": 1.292,
+        "volume5mUsd": 838.439587914,
+        "volume1hUsd": 838.439587914,
+        "txns5mBuys": 16,
+        "txns5mSells": 10,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "9xKwpkdBxB8KpozuvLPTKH4kr3af52Zzfo5T4uxNF4xA",
+        "name": "NICHOLLS / SOL",
+        "baseTokenMint": "Ap4WTdjyBKnmkFg1VYdbxHtnVN3jzC7hBfgoS43Fpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:41Z",
+        "fdvUsd": 1728.743338,
+        "reserveUsd": 1368.68739436096,
+        "priceUsd": 0.0000017287433381670986,
+        "change5mPct": -1.963,
+        "change1hPct": -1.963,
+        "volume5mUsd": 41.3641931592,
+        "volume1hUsd": 41.3641931592,
+        "txns5mBuys": 1,
+        "txns5mSells": 2,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "ZVH9oEgsSju8FJsAM8JJ8S1Y7NXfcymp5iT3G6tXch1",
+        "name": "GF / Punch",
+        "baseTokenMint": "Ajzu35s6eS7bDtHVfesFHmRHmtCiyjfqEF7WkxHMpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:36Z",
+        "fdvUsd": 1154.07732,
+        "reserveUsd": 0.106834291701184,
+        "priceUsd": 0.0000011540773203912454,
+        "change5mPct": 0,
+        "change1hPct": 0,
+        "volume5mUsd": 0.1068765713,
+        "volume1hUsd": 0.1068765713,
+        "txns5mBuys": 1,
+        "txns5mSells": 0,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "7E4yqCKpJk8JwgCHVAUF1GADL1p5exYokBkCTbqUf5VJ",
+        "name": "FRUG / SOL",
+        "baseTokenMint": "HFVWvEKsQo6Wz8kT4ffZvjkn9x5QBGrymzzNNNxepump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:30Z",
+        "fdvUsd": 2185.04701,
+        "reserveUsd": 866.761,
+        "priceUsd": 8.073594976759227e-7,
+        "change5mPct": -33.057,
+        "change1hPct": -33.057,
+        "volume5mUsd": 171.2963247183,
+        "volume1hUsd": 171.2963247183,
+        "txns5mBuys": 15,
+        "txns5mSells": 16,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "3rZTFnGTS7i7f1KWu5BTerLK1YUf3D3xgykhFjWp8NbX",
+        "name": "TBTC / WBTC",
+        "baseTokenMint": "5JtghB7DQWkzVSXAFtLdEWFpu82PjivijTzSFh27ETCH",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:30Z",
+        "fdvUsd": 3388.811134,
+        "reserveUsd": 2680.4631,
+        "priceUsd": 0.000003388811133883453,
+        "change5mPct": -6.237,
+        "change1hPct": -6.237,
+        "volume5mUsd": 374.5221985008,
+        "volume1hUsd": 374.5221985008,
+        "txns5mBuys": 7,
+        "txns5mSells": 3,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "HrTJpURBpF9VBckHwiSWn72QFYkgfaoKZQLeMW51UG8V",
+        "name": "LORE / SOL",
+        "baseTokenMint": "EiN1wYPzo61j7b1LM3fc6pUC3UMeAKvmjkCuQaLofFYY",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pumpswap",
+        "createdAt": "2026-12-11T11:56:29Z",
+        "fdvUsd": 36550.18565,
+        "reserveUsd": 11288.7972,
+        "priceUsd": 0.00004756132048875757,
+        "change5mPct": 21.492,
+        "change1hPct": 21.492,
+        "volume5mUsd": 7204.6900863265,
+        "volume1hUsd": 7204.6900863265,
+        "txns5mBuys": 57,
+        "txns5mSells": 59,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "Ez8yByQrhd3aWgyd7cgC5MJRnZZyz8j4KZh815FkofDH",
+        "name": "LORE / SOL",
+        "baseTokenMint": "EiN1wYPzo61j7b1LM3fc6pUC3UMeAKvmjkCuQaLofFYY",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "meteora-damm-v2",
+        "createdAt": "2026-12-11T11:56:29Z",
+        "fdvUsd": 36505.87735,
+        "reserveUsd": 0.1896,
+        "priceUsd": 0.00004151883636887182,
+        "change5mPct": 18.338,
+        "change1hPct": 18.338,
+        "volume5mUsd": 0.1068647843,
+        "volume1hUsd": 0.1068647843,
+        "txns5mBuys": 6,
+        "txns5mSells": 1,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "GdHuiFz4kz2aY1tRnXtL5FvcJFZSY3wXUPya8RosrHTH",
+        "name": "YUMMY / SOL",
+        "baseTokenMint": "8MQ8Eohgm2s4C4uEVG8JVUVrh8qg8nkgh2ozV11wpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:26Z",
+        "fdvUsd": 122.44365162,
+        "reserveUsd": 85.5235,
+        "priceUsd": 4.6766023283546775e-8,
+        "change5mPct": -96.204,
+        "change1hPct": -96.204,
+        "volume5mUsd": 92.3227057995,
+        "volume1hUsd": 92.3227057995,
+        "txns5mBuys": 25,
+        "txns5mSells": 27,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "2QhFuapsMs6GRf172WSzNkgk1cNtj1NVC3NZwhFo5vo4",
+        "name": "jellyjelly / SOL",
+        "baseTokenMint": "65DvM4xRkSbKRFMowdfCRiEQNA2BcdRGDCjinSt1tYYA",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "raydium",
+        "createdAt": "2026-12-11T11:56:25Z",
+        "fdvUsd": 10.21057891,
+        "reserveUsd": 14.118,
+        "priceUsd": 7.855619726854366e-9,
+        "change5mPct": -53.861,
+        "change1hPct": -53.861,
+        "volume5mUsd": 3.6637362858,
+        "volume1hUsd": 3.6637362858,
+        "txns5mBuys": 7,
+        "txns5mSells": 2,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "H1hGDeYkYx3og4a7LF7f6yrWsj8SWBz8JFsQBQSHyRBV",
+        "name": "MOONDOG / SOL",
+        "baseTokenMint": "BPFLgcLQMtZEAfQS2nnjRBY328uFNu3oeZE1W1gFe1jD",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pumpswap",
+        "createdAt": "2026-12-11T11:56:25Z",
+        "fdvUsd": 3631.4314326314,
+        "reserveUsd": 6615.9576,
+        "priceUsd": 0.000003640386767072499,
+        "change5mPct": 10.54,
+        "change1hPct": 10.54,
+        "volume5mUsd": 692.3394873776,
+        "volume1hUsd": 692.3394873776,
+        "txns5mBuys": 26,
+        "txns5mSells": 6,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "AgcNDzTsDfZtZ6Mhbffe2fprcELZUrwnoZdqEq3LdCRz",
+        "name": "xQc / ANT",
+        "baseTokenMint": "FSXRLaRn8U54cVBFqLRY6BKkPNmshdrhmxtHU3ktpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:24Z",
+        "fdvUsd": 3270.956322,
+        "reserveUsd": 2592.5995,
+        "priceUsd": 0.000003150995214035723,
+        "change5mPct": 0.254,
+        "change1hPct": 0.254,
+        "volume5mUsd": 607.8026275015,
+        "volume1hUsd": 607.8026275015,
+        "txns5mBuys": 5,
+        "txns5mSells": 4,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "4g817PEdbz5rCt5VDLsTaFWfpVH373qq5LbDUNqRgXuT",
+        "name": "JEWINU / SOL",
+        "baseTokenMint": "F3wt4ovDPqiZotUxnYu3s297o9eimECALLA1HLjEpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:23Z",
+        "fdvUsd": 1606.822359,
+        "reserveUsd": 1275.7169,
+        "priceUsd": 0.0000016068223586520458,
+        "change5mPct": -0.23,
+        "change1hPct": -0.23,
+        "volume5mUsd": 5.6905884366,
+        "volume1hUsd": 5.6905884366,
+        "txns5mBuys": 3,
+        "txns5mSells": 3,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "9ywPHgf3fcyiD5ihMyL6hmRYQDf3xTchsodeLsRqNkpH",
+        "name": "ONE / SOL",
+        "baseTokenMint": "G6t27apCVpj4oH6VcJ93xQwpsKWD9zrZT2HPzgV4pump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:22Z",
+        "fdvUsd": 1606.818919,
+        "reserveUsd": 1279.4671,
+        "priceUsd": 0.0000016068189189880278,
+        "change5mPct": -9.65,
+        "change1hPct": -9.65,
+        "volume5mUsd": 352.4733589714,
+        "volume1hUsd": 352.4733589714,
+        "txns5mBuys": 3,
+        "txns5mSells": 9,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "3WyXtb4A8ULQEcBLDjmaCgmRAAt1TPfkQ3X9nUytHegH",
+        "name": "PATRICK / SOL",
+        "baseTokenMint": "DsvrziUFtn67soENL1DquxX9cGX27tWiJAihWgJopump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:22Z",
+        "fdvUsd": 740.8155282,
+        "reserveUsd": 297.1232,
+        "priceUsd": 3.70082804796448e-7,
+        "change5mPct": -77.089,
+        "change1hPct": -77.089,
+        "volume5mUsd": 27.9195840051,
+        "volume1hUsd": 27.9195840051,
+        "txns5mBuys": 9,
+        "txns5mSells": 13,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "6odEmEN73JaJniK6y42QjEemSgo4EGCUTb458aJnJFeP",
+        "name": "CBN / SOL",
+        "baseTokenMint": "C7UEBBHLaKCQgR6Jc2yaSWg8m2J3pWpbPRN218Vgpump",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:20Z",
+        "fdvUsd": 497.834059,
+        "reserveUsd": 277.9902,
+        "priceUsd": 2.201161299802164e-7,
+        "change5mPct": -84.592,
+        "change1hPct": -84.592,
+        "volume5mUsd": 553.8915517052,
+        "volume1hUsd": 553.8915517052,
+        "txns5mBuys": 51,
+        "txns5mSells": 40,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "FSbYK5hQSxTxf1UaPLH9YVFHQBrwqkmpdv4atSBgwYvG",
+        "name": "MUCHPAD / WBTC",
+        "baseTokenMint": "6kY5utKzdHBHitRhrCg7dnfS2hDAagjKE8bPRCMRETCH",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "meteora-dbc",
+        "createdAt": "2026-12-11T11:56:20Z",
+        "fdvUsd": 1914.499824,
+        "reserveUsd": 1973.8866,
+        "priceUsd": 0.000001940076553225967,
+        "change5mPct": 0.249,
+        "change1hPct": 0.249,
+        "volume5mUsd": 980.8532656477,
+        "volume1hUsd": 980.8532656477,
+        "txns5mBuys": 13,
+        "txns5mSells": 13,
+        "dexCrossCheck": null
+      },
+      {
+        "address": "Ekx3J6MFPC85RsRvLe95QpNciDRUThoBBj32DTMaoF2a",
+        "name": "SUPERROB / SOL",
+        "baseTokenMint": "4hr3eaDkyWKtio8PtBgBSP8FQtiedCfN2HctDuoiiUFE",
+        "baseTokenSymbol": null,
+        "quoteTokenSymbol": null,
+        "dexId": "pump-fun",
+        "createdAt": "2026-12-11T11:56:18Z",
+        "fdvUsd": 5320.48053,
+        "reserveUsd": 4703.7136,
+        "priceUsd": 0.000001143433825061037,
+        "change5mPct": 65.316,
+        "change1hPct": 65.316,
+        "volume5mUsd": 123.5094461194,
+        "volume1hUsd": 123.5094461194,
+        "txns5mBuys": 33,
+        "txns5mSells": 20,
+        "dexCrossCheck": null
+      }
+    ],
     "solUsdcPool": {
       "pairAddress": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
       "dexId": "raydium",
-      "priceUsd": 57.17,
-      "liquidityUsd": 9333793.73,
-      "volume24hUsd": 1934807.37,
-      "change24hPct": -4.34,
-      "txns24hBuys": 20550,
-      "txns24hSells": 14335,
+      "priceUsd": 57.46,
+      "liquidityUsd": 9357340.04,
+      "volume24hUsd": 1936397.42,
+      "change24hPct": -4.29,
+      "txns24hBuys": 20564,
+      "txns24hSells": 14339,
       "url": "https://dexscreener.com/solana/58oqchx4ywmvkdwllzzbi4chocc2fqcuwbkwmihlyqo2"
     },
-    "failedEndpoints": [
-      "/onchain/networks/solana/new_pools"
-    ]
+    "failedEndpoints": []
   },
-  "events": [],
-  "memos": [],
+  "events": [
+    {
+      "kind": "new_pool",
+      "subject": "PVE / SOL",
+      "summary": "New Solana pool PVE / SOL: $1.6K reserve, $838.44 in 5m, 16 buys",
+      "figures": [
+        {
+          "label": "Pool reserve",
+          "value": "$1.6K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m volume",
+          "value": "$838.44",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m buys / sells",
+          "value": "16 / 10",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-11T11:56:42Z",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Fully diluted valuation",
+          "value": "$2.0K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        }
+      ],
+      "evidence": [
+        "New Solana pool PVE / SOL (DEX: pump-fun) cleared all three new-pool thresholds: reserve $1.6K (min $1.0K), 5m volume $838.44 (min $500.00), 16 buys in 5m (min 10)."
+      ],
+      "verdict": "WATCH",
+      "verdictReasons": [
+        "Pool cleared the minimum thresholds, but early flow is modest — worth watching in case it builds.",
+        "No paper trade: new-pool INVESTIGATE needs strong early buys, and this pool does not have them yet."
+      ],
+      "dataGaps": [
+        "Dexscreener cross-check unavailable for this token (no pair indexed yet) — the new-pool signal is CoinGecko-only."
+      ]
+    }
+  ],
+  "memos": [
+    {
+      "id": "memo-20261211115708-pve-sol-1",
+      "createdAt": "2026-12-11T11:57:08.923Z",
+      "kind": "new_pool",
+      "subject": "PVE / SOL",
+      "title": "New Solana pool: PVE / SOL",
+      "figures": [
+        {
+          "label": "Pool reserve",
+          "value": "$1.6K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m volume",
+          "value": "$838.44",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "5m buys / sells",
+          "value": "16 / 10",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Pool created",
+          "value": "2026-12-11T11:56:42Z",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        },
+        {
+          "label": "Fully diluted valuation",
+          "value": "$2.0K",
+          "source": "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+        }
+      ],
+      "why": [
+        "New Solana pool PVE / SOL (DEX: pump-fun) cleared all three new-pool thresholds: reserve $1.6K (min $1.0K), 5m volume $838.44 (min $500.00), 16 buys in 5m (min 10)."
+      ],
+      "verdict": "WATCH",
+      "verdictReasons": [
+        "Pool cleared the minimum thresholds, but early flow is modest — worth watching in case it builds.",
+        "No paper trade: new-pool INVESTIGATE needs strong early buys, and this pool does not have them yet."
+      ],
+      "dataGaps": [
+        "Dexscreener cross-check unavailable for this token (no pair indexed yet) — the new-pool signal is CoinGecko-only."
+      ],
+      "sources": [
+        "GET /onchain/networks/solana/new_pools (api.coingecko.com)"
+      ]
+    }
+  ],
   "trades": [],
   "portfolio": {
     "cashUsd": 1000,
     "startingCashUsd": 1000,
     "positions": [],
     "trades": [],
-    "updatedAt": "2026-12-11T11:54:56.323Z"
+    "updatedAt": "2026-12-11T11:57:08.924Z"
   },
   "activity": [
     {
-      "at": "2026-12-11T11:54:52.597Z",
+      "at": "2026-12-11T11:57:04.324Z",
       "type": "run_started",
-      "message": "Sentinel run run-20261211115452-1 started (mode: analyst)."
+      "message": "Sentinel run run-20261211115704-1 started (mode: analyst)."
     },
     {
-      "at": "2026-12-11T11:54:53.389Z",
+      "at": "2026-12-11T11:57:05.166Z",
       "type": "watch_fetched",
       "message": "Fetched /coins/markets: 10 coins.",
       "detail": {
@@ -349,19 +821,24 @@
       }
     },
     {
-      "at": "2026-12-11T11:54:55.789Z",
-      "type": "warning",
-      "message": "New-pools fetch failed: CoinGecko 401 on /onchain/networks/solana/new_pools."
+      "at": "2026-12-11T11:57:07.765Z",
+      "type": "watch_fetched",
+      "message": "Fetched /onchain/networks/solana/new_pools: 20 pools."
     },
     {
-      "at": "2026-12-11T11:54:56.322Z",
+      "at": "2026-12-11T11:57:08.923Z",
       "type": "event_detected",
-      "message": "No event cleared a threshold this run. Nothing to memo."
+      "message": "new_pool — PVE / SOL: New Solana pool PVE / SOL: $1.6K reserve, $838.44 in 5m, 16 buys (verdict WATCH)."
     },
     {
-      "at": "2026-12-11T11:54:56.323Z",
+      "at": "2026-12-11T11:57:08.923Z",
+      "type": "memo_written",
+      "message": "Memo memo-20261211115708-pve-sol-1 written: New Solana pool: PVE / SOL (verdict WATCH)."
+    },
+    {
+      "at": "2026-12-11T11:57:08.924Z",
       "type": "run_finished",
-      "message": "Run run-20261211115452-1 finished: 0 event(s), 0 memo(s), 0 paper trade(s), 1 failed endpoint(s)."
+      "message": "Run run-20261211115704-1 finished: 1 event(s), 1 memo(s), 0 paper trade(s), 0 failed endpoint(s)."
     }
   ]
 }

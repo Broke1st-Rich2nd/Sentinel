@@ -2,8 +2,10 @@
  * CoinGecko client — the CORE data feed. Every memo figure comes from here.
  *
  * Modes (labelled honestly in the UI and in every run log):
- *   - "analyst": COINGECKO_API_KEY present, `x-cg-api-key` header sent.
- *   - "demo":    no key, same public endpoints, no header, lower limits.
+ *   - "analyst": COINGECKO_API_KEY present, Pro API host with the
+ *     `x-cg-pro-api-key` header (the public host rejects this key on
+ *     onchain endpoints with 401 — verified live Dec 11, 2026).
+ *   - "demo":    no key, public endpoints, no header, lower limits.
  *
  * Demo-mode limits verified live Dec 9, 2026 from this machine:
  *   - WORKS: /coins/markets, /search/trending, /coins/categories,
@@ -27,6 +29,7 @@
 import {
   CG_BASE,
   CG_CALL_SPACING_MS,
+  CG_PRO_BASE,
   THRESHOLDS,
   TRACKED_CATEGORIES,
   WATCHLIST,
@@ -69,6 +72,8 @@ export interface CgClient {
 export function createCgClient(apiKey: string): CgClient {
   const key = apiKey.trim();
   const mode: CgMode = key ? "analyst" : "demo";
+  const base = key ? CG_PRO_BASE : CG_BASE;
+  const headers: Record<string, string> = key ? { "x-cg-pro-api-key": key } : {};
   let lastCallAt = 0;
 
   async function pacedFetch(url: string, endpoint: string): Promise<unknown> {
@@ -78,7 +83,7 @@ export function createCgClient(apiKey: string): CgClient {
     let res: Response;
     try {
       res = await fetch(url, {
-        headers: key ? { "x-cg-api-key": key } : {},
+        headers,
       });
     } catch (e) {
       throw new CgError(endpoint, null, e instanceof Error ? e.message : String(e));
@@ -90,7 +95,7 @@ export function createCgClient(apiKey: string): CgClient {
       lastCallAt = Date.now();
       try {
         res = await fetch(url, {
-          headers: key ? { "x-cg-api-key": key } : {},
+          headers,
         });
       } catch (e) {
         throw new CgError(endpoint, null, e instanceof Error ? e.message : String(e));
@@ -105,7 +110,7 @@ export function createCgClient(apiKey: string): CgClient {
   async function fetchMarkets(): Promise<MarketCoin[]> {
     const ids = WATCHLIST.map((w) => w.id).join(",");
     const endpoint = `/coins/markets?ids=${ids}`;
-    const url = `${CG_BASE}/coins/markets?vs_currency=usd&ids=${encodeURIComponent(ids)}&price_change_percentage=1h,24h`;
+    const url = `${base}/coins/markets?vs_currency=usd&ids=${encodeURIComponent(ids)}&price_change_percentage=1h,24h`;
     const rows = (await pacedFetch(url, endpoint)) as unknown[];
     if (!Array.isArray(rows)) throw new CgError(endpoint, null, "unexpected response");
     const out: MarketCoin[] = [];
@@ -136,7 +141,7 @@ export function createCgClient(apiKey: string): CgClient {
 
   async function fetchTrending(): Promise<TrendingCoin[]> {
     const endpoint = "/search/trending";
-    const body = (await pacedFetch(`${CG_BASE}/search/trending`, endpoint)) as {
+    const body = (await pacedFetch(`${base}/search/trending`, endpoint)) as {
       coins?: Array<{ item?: Record<string, unknown> }>;
     };
     const out: TrendingCoin[] = [];
@@ -158,7 +163,7 @@ export function createCgClient(apiKey: string): CgClient {
   async function fetchCategories(): Promise<CategoryStat[]> {
     const endpoint = "/coins/categories";
     const rows = (await pacedFetch(
-      `${CG_BASE}/coins/categories?order=market_cap_desc`,
+      `${base}/coins/categories?order=market_cap_desc`,
       endpoint,
     )) as unknown[];
     if (!Array.isArray(rows)) throw new CgError(endpoint, null, "unexpected response");
@@ -182,7 +187,7 @@ export function createCgClient(apiKey: string): CgClient {
   async function fetchNewPools(): Promise<NewPool[]> {
     const endpoint = "/onchain/networks/solana/new_pools";
     const body = (await pacedFetch(
-      `${CG_BASE}/onchain/networks/solana/new_pools`,
+      `${base}/onchain/networks/solana/new_pools`,
       endpoint,
     )) as { data?: Array<Record<string, unknown>> };
     const out: NewPool[] = [];
@@ -228,7 +233,7 @@ export function createCgClient(apiKey: string): CgClient {
   async function fetchVolumeRatio(coinId: string): Promise<number | null> {
     const endpoint = `/coins/${coinId}/market_chart?days=7`;
     const body = (await pacedFetch(
-      `${CG_BASE}/coins/${encodeURIComponent(coinId)}/market_chart?vs_currency=usd&days=7`,
+      `${base}/coins/${encodeURIComponent(coinId)}/market_chart?vs_currency=usd&days=7`,
       endpoint,
     )) as { total_volumes?: Array<[number, number]> };
     const points = (body.total_volumes ?? []).filter(

@@ -47,7 +47,7 @@ cp .env.example .env
 # VITE_COINGECKO_API_KEY=...   (browser UI — rebuild after adding)
 ```
 
-The agent then runs in **ANALYST mode** (the `x-cg-api-key` header is sent, higher limits, onchain pool-detail endpoints unlock). **Never commit `.env` with a real key — it is gitignored, and no key value appears in any file, log, or report in this repo.**
+The agent then runs in **ANALYST mode** (Pro API host with the `x-cg-pro-api-key` header, higher limits, onchain pool-detail endpoints unlock). **Never commit `.env` with a real key — it is gitignored, and no key value appears in any file, log, or report in this repo.**
 
 ## How CoinGecko API is used
 
